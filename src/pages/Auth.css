@@ -1,0 +1,37 @@
+.auth-container {
+  width: 350px;
+  margin: 80px auto;       /* centers horizontally and adds some top margin */
+  padding: 30px;
+  border-radius: 10px;
+  background: #f0f4f8;    /* light background */
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  text-align: center;      /* centers text inside */
+}
+
+.auth-container h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.auth-container input {
+  width: 90%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.auth-container button {
+  padding: 10px 20px;
+  margin-top: 10px;
+  border-radius: 5px;
+  border: none;
+  background-color: #4caf50;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.auth-container button:hover {
+  background-color: #45a049;
+}
